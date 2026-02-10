@@ -1,11 +1,11 @@
-📊 Hospital Data Analysis using SQL (PostgreSQL)
+📊 **Hospital Data Analysis using SQL (PostgreSQL)**
 
 Project Overview
 This project focuses on analyzing hospital operations data using SQL to extract meaningful insights related to patients, doctors, departments, medical expenses, and hospital stay duration. The analysis helps understand hospital performance and patient trends using real-world SQL queries.
 
-🗂 Database Structure
+🗂 **Database Structure**
 
-The project uses a structured table Hospital_Data with the following columns:
+The project uses a structured table **Hospital_Data** with the following columns:
 
 Hospital_Name
 
@@ -23,33 +23,33 @@ Discharge_Date
 
 Medical_Expenses
 
-🔍 SQL Analysis Performed
+🔍 **SQL Analysis Performed**
 
-Total Number of Patients across all hospitals
+1.Total Number of Patients across all hospitals
 
-Average Number of Doctors per Hospital
+2.Average Number of Doctors per Hospital
 
-Top 3 Departments with the highest number of patients
+3.Top 3 Departments with the highest number of patients
 
-Hospital with Maximum Medical Expenses
+4.Hospital with Maximum Medical Expenses
 
-Daily Average Medical Expenses per hospital
+5.Daily Average Medical Expenses per hospital
 
-Longest Hospital Stay using date difference
+6.Longest Hospital Stay using date difference
 
-Total Patients Treated per City
+7.Total Patients Treated per City
 
-Average Length of Stay per Department
+8.Average Length of Stay per Department
 
-Department with the Lowest Number of Patients
+9.Department with the Lowest Number of Patients
 
-Monthly Medical Expenses Report
+10.Monthly Medical Expenses Report
 
-Month-wise aggregation
+          - Month-wise aggregation
 
-Month name–wise expense reporting
+          - Month name–wise expense reporting
 
-🛠 SQL Concepts Used
+🛠 **SQL Concepts Used**
 
 CREATE TABLE, DROP TABLE
 
@@ -61,13 +61,13 @@ Date functions: DATE_TRUNC, TO_CHAR
 
 Date arithmetic (Discharge_Date − Admission_Date)
 
-📁 Files in Repository
+📁 **Files in Repository**
 
 Hospital_Data.csv – Raw dataset
 
 Hospital Data Project.sql – SQL queries for analysis
 
-🎯 Key Learning Outcomes
+🎯 **Key Learning Outcomes**
 
 Hands-on experience with healthcare data analysis
 
